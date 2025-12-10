@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx-pod 
+  labels:
+    zone: prod
+    version: v1
+    otro: test
+spec:
+  containers:
+  - name: nginx-container # nombre del contenedor
+    image: ricardotovar/nginx:v1 # usaremos la imagen de nginx personalizada

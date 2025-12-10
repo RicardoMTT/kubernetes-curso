@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: tomcat-pod
+  labels: # Etiquetas
+    estado: "desarrollo"
+    responsable: "Ricardo"
+spec:
+  containers:
+    - name: tomcat-container
+      image: tomcat

@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx-deployment-test
+spec: # Specification del deployment
+  selector: # permite seleccionar objetos ( pods ) que contienen el label "app: nginx"
+    matchLabels:
+      app: nginx
+  replicas: 2 # indica que se desean 2 pods al inicio del despliegue e
+  template:
+    metadata:
+      labels:
+        app: nginx
+    spec: # spec de los contenedores
+      containers:
+        - name: nginx
+          image: nginx
+          ports:
+            - containerPort: 80
